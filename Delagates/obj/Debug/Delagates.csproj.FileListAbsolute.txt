@@ -1,0 +1,14 @@
+D:\Skylark\Dot Net\C Sharp\Console\Delagates\Delagates\bin\Debug\Delagates.exe.config
+D:\Skylark\Dot Net\C Sharp\Console\Delagates\Delagates\bin\Debug\Delagates.exe
+D:\Skylark\Dot Net\C Sharp\Console\Delagates\Delagates\bin\Debug\Delagates.pdb
+D:\Skylark\Dot Net\C Sharp\Console\Delagates\Delagates\obj\Debug\Delagates.csproj.AssemblyReference.cache
+D:\Skylark\Dot Net\C Sharp\Console\Delagates\Delagates\obj\Debug\Delagates.csproj.CoreCompileInputs.cache
+D:\Skylark\Dot Net\C Sharp\Console\Delagates\Delagates\obj\Debug\Delagates.exe
+D:\Skylark\Dot Net\C Sharp\Console\Delagates\Delagates\obj\Debug\Delagates.pdb
+D:\Skylark\Dot_Net\C_Sharp\Console\Delagates\Delagates\bin\Debug\Delagates.exe.config
+D:\Skylark\Dot_Net\C_Sharp\Console\Delagates\Delagates\bin\Debug\Delagates.exe
+D:\Skylark\Dot_Net\C_Sharp\Console\Delagates\Delagates\bin\Debug\Delagates.pdb
+D:\Skylark\Dot_Net\C_Sharp\Console\Delagates\Delagates\obj\Debug\Delagates.csproj.AssemblyReference.cache
+D:\Skylark\Dot_Net\C_Sharp\Console\Delagates\Delagates\obj\Debug\Delagates.csproj.CoreCompileInputs.cache
+D:\Skylark\Dot_Net\C_Sharp\Console\Delagates\Delagates\obj\Debug\Delagates.exe
+D:\Skylark\Dot_Net\C_Sharp\Console\Delagates\Delagates\obj\Debug\Delagates.pdb
